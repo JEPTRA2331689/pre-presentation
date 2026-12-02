@@ -1,0 +1,9 @@
+{
+  "name": "pre-presentation",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Site interactif de présentation du Parcours recherche-études pour les foires",
+  "scripts": {
+    "start": "node server.js"
+  }
+}

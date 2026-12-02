@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parcours recherche-études — Excel, c'était bien… en 2006.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@600;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
+  <!-- Le « p » du logo : son jambage descend à mesure qu'on défile -->
+  <div class="p-progress" aria-hidden="true">
+    <svg class="p-glyph" viewBox="0 0 44 40"><path d="M0 3h11v37H0z" /><path fill-rule="evenodd" d="M25 3a17 17 0 1 1 0 34a17 17 0 1 1 0-34zM26 12.5a7.5 7.5 0 1 0 0 15a7.5 7.5 0 1 0 0-15z" /></svg>
+    <div class="p-stem"><span class="p-tip" id="p-tip">2006</span></div>
+  </div>
+  <div class="wipe" aria-hidden="true"></div>
+  <div class="veil" aria-hidden="true"></div>
+  <div class="tour-badge" id="tour-badge" aria-live="polite"><i></i>Visite automatique · Touchez l'écran pour explorer</div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ============ 2006 : HERO ============ -->
+  <section class="hero" id="top" data-label="2006">
+    <div class="xp-desktop" aria-hidden="true">
+      <div class="xp-hill"></div>
+      <div class="xp-window" id="xp-window">
+        <div class="xp-titlebar">
+          <span class="xl-icon">X</span>
+          <span class="xp-title">Microsoft Excel - TableauSuivi_V1_2026-S1.xls</span>
+          <span class="xp-btns"><i>_</i><i>□</i><i class="x">×</i></span>
+        </div>
+        <div class="xp-menu">Fichier&nbsp;&nbsp; Édition&nbsp;&nbsp; Affichage&nbsp;&nbsp; Insertion&nbsp;&nbsp; Format&nbsp;&nbsp; Outils&nbsp;&nbsp; Données&nbsp;&nbsp; Fenêtre&nbsp;&nbsp; ?</div>
+        <div class="xp-formula"><span class="fx-cell" id="fx-cell">I6</span><span class="fx">fx</span><span class="fx-text" id="fx-text"></span></div>
+        <div class="sheet-wrap"><table class="sheet" id="sheet"></table></div>
+        <div class="xp-tabs"><span class="on">V1_2026-S1</span><span>V1_2025-S2</span><span>V1_2025-S1</span><span>Listes</span></div>
+      </div>
+      <div class="toasts" id="toasts"></div>
+      <div class="xp-taskbar"><span class="xp-start">démarrer</span><span class="xp-task">📊 TableauSuivi…</span><span class="xp-task">💬 Teams et courriels non lus (<b id="inbox-count">0</b>)</span><span class="xp-clock">2006</span></div>
+    </div>
+
+    <div class="hero-card">
+      <img class="hero-logo" src="images/logo.png" alt="Parcours recherche-études" />
+      <p class="eyebrow">Le suivi du parcours, avant</p>
+      <h1 class="display split">Excel, c'était bien…</h1>
+      <p class="display era">en <span class="year" id="year"><span>2</span><span>0</span><span class="roll" id="roll-a">0</span><span class="roll" id="roll-b">6</span></span>.</p>
+      <button class="btn btn-lg" id="go-2026">Passer en 2026 <span class="arrow">→</span></button>
+      <p class="hint">ou faites défiler</p>
+    </div>
+  </section>
+
+  <!-- ============ AVANT ============ -->
+  <section class="before" id="before" data-label="2006">
+    <div class="wrap">
+      <p class="eyebrow reveal">Comment ça marchait</p>
+      <h2 class="h-lg reveal split">Un fichier, des formules et beaucoup de messages.</h2>
+      <div class="before-grid">
+        <article class="card wash reveal">
+          <span class="big-num" data-count="1">0</span>
+          <h3>fichier Excel par session</h3>
+          <p>Une nouvelle feuille chaque session. Les heures des sessions passées sont recopiées à la main dans la suivante.</p>
+        </article>
+        <article class="card mist reveal">
+          <span class="big-num" data-count="1600" data-sep>0</span>
+          <h3>messages par session</h3>
+          <p>Un message Teams ou un courriel à chaque élève, pour chaque activité, pour savoir qui veut s'inscrire. <small>(80 élèves × 20 activités)</small></p>
+        </article>
+        <article class="card sky reveal">
+          <span class="big-num" data-count="57">0</span>
+          <h3>colonnes à tenir à jour</h3>
+          <p>Présences, contrat, horaire, droit à l'image, heures, volets… et les colonnes cachées qui font les calculs.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
+
+  <!-- ============ 2026 ============ -->
+  <section class="intro-2026" id="now" data-label="2026">
+    <div class="wrap center">
+      <p class="eyebrow reveal">Bienvenue en 2026</p>
+      <h2 class="display reveal split">Une plateforme. <em>Trois gains.</em></h2>
+      <div class="pills reveal">
+        <a class="pill" href="#fiabilite"><b>01</b> Fiabilité</a>
+        <a class="pill" href="#autonomie"><b>02</b> Autonomie de l'élève</a>
+        <a class="pill" href="#temps"><b>03</b> Temps gagné</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 01 FIABILITÉ -->
+  <section class="pillar" id="fiabilite" data-label="Fiabilité">
+    <div class="wrap pillar-grid">
+      <div class="pillar-text">
+        <p class="eyebrow reveal">01 — Fiabilité</p>
+        <h2 class="h-lg reveal split">PRE calcule. Vous n'avez plus à le faire.</h2>
+        <p class="lead reveal">Heures, activités, progression par volet : tout est calculé automatiquement, à partir des présences. Toujours à jour, sans formule à vérifier.</p>
+        <div class="then reveal">
+          <span class="tag tag-old">2006</span>
+          <code class="typed" id="formula" data-text="=MMULT(AF6:AY6;TRANSPOSE($L$2:$AE$2))+H6"></code>
+          <p>Convertir 1 h 15 en 1,25, additionner, recopier, vérifier la formule…</p>
+        </div>
+      </div>
+      <div class="pillar-demo panel slate reveal">
+        <span class="tag tag-new">2026 · Essayez !</span>
+        <div class="demo-card">
+          <div class="demo-head">
+            <div>
+              <p class="muted">Camille Côté · Volet 1</p>
+              <p class="demo-title">Activités confirmées</p>
+            </div>
+            <div class="ring" id="ring"><svg viewBox="0 0 120 120"><circle class="ring-bg" cx="60" cy="60" r="52"/><circle class="ring-fg" id="ring-fg" cx="60" cy="60" r="52"/></svg><div class="ring-label"><b id="ring-hours">0</b><span>/ 20 h</span></div></div>
+          </div>
+          <ul class="activity-list" id="activity-list"></ul>
+          <p class="done-msg" id="done-msg">🎉 Volet 1 complété ! Camille passe au volet 2.</p>
+        </div>
+        <img class="shot float" src="images/pre-student.jpg" alt="Fiche étudiant dans PRE" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 AUTONOMIE -->
+  <section class="pillar alt" id="autonomie" data-label="Autonomie">
+    <div class="wrap pillar-grid reverse">
+      <div class="pillar-text">
+        <p class="eyebrow reveal">02 — Autonomie de l'élève</p>
+        <h2 class="h-lg reveal split">L'élève sait où il en est. Sans demander.</h2>
+        <p class="lead reveal">Chaque élève a son propre accès. Il voit ses heures, ses activités et sa progression dans chaque volet, en tout temps.</p>
+        <div class="then reveal">
+          <span class="tag tag-old">2006</span>
+          <p class="chat-label">💬 Conversation Teams</p>
+          <div class="chat" id="chat"></div>
+        </div>
+      </div>
+      <div class="pillar-demo panel wash reveal">
+        <span class="tag tag-new">2026 · Vue élève</span>
+        <div class="phone">
+          <div class="phone-notch"></div>
+          <div class="phone-screen">
+            <img src="images/logo.png" alt="" class="phone-logo" />
+            <p class="phone-hello">Bonjour, Camille 👋</p>
+            <div class="sec-pill" id="sec-pill"><span>Volet 1</span><b id="sec-hours">17,5h/20h</b></div>
+            <div class="bar"><i id="sec-bar"></i></div>
+            <p class="muted phone-sub">Activités participées</p>
+            <ul class="done-list">
+              <li class="prev"><span>✓</span>Sessions précédentes<b>10 h</b></li>
+              <li><span>✓</span>Conférence interordre<b>4 h</b></li>
+              <li><span>✓</span>Visite des laboratoires<b>3,5 h</b></li>
+              <li class="new" id="new-act"><span>✓</span>Ma thèse en 180 secondes<b>2,5 h</b></li>
+            </ul>
+            <div class="next-act">
+              <p class="muted">À venir</p>
+              <p><b>La persévérance en recherche</b></p>
+              <p class="muted">Jeudi · 13 h 00 · Local B-214</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 03 TEMPS -->
+  <section class="pillar time" id="temps" data-label="Temps gagné">
+    <div class="wrap">
+      <div class="center">
+        <p class="eyebrow reveal">03 — Temps gagné</p>
+        <h2 class="h-lg reveal split">Le résultat des deux premiers.</h2>
+        <div class="equation reveal" id="equation">
+          <span class="eq-chip">Fiabilité</span><span class="eq-op">+</span><span class="eq-chip">Autonomie</span><span class="eq-op">=</span><span class="eq-chip strong">Du temps pour accompagner les élèves</span>
+        </div>
+      </div>
+
+      <div class="calc panel slate reveal">
+        <div class="calc-controls">
+          <label>Élèves dans le parcours <output id="out-students">80</output>
+            <input type="range" id="in-students" min="20" max="200" step="5" value="80" /></label>
+          <label>Activités par session <output id="out-acts">20</output>
+            <input type="range" id="in-acts" min="5" max="40" step="1" value="20" /></label>
+          <p class="note">Estimation : 1 min par message envoyé et lu, 20 s par présence saisie, 1 min par question d'élève.</p>
+        </div>
+        <div class="calc-results">
+          <div class="result"><span class="big-num" id="r-msg">0</span><p>messages en moins par session</p></div>
+          <div class="result"><span class="big-num" id="r-cells">0</span><p>cellules qui n'ont plus à être remplies à la main</p></div>
+          <div class="result hero-result"><span class="big-num" id="r-hours">0</span><p>heures libérées par session</p></div>
+        </div>
+      </div>
+
+      <div class="days reveal" id="days">
+        <div class="day">
+          <span class="tag tag-old">Une semaine en 2006</span>
+          <div class="day-bar">
+            <i style="--w:38%" class="seg s1">Messages Teams et courriels</i><i style="--w:27%" class="seg s2">Saisie Excel</i><i style="--w:15%" class="seg s3">Vérifications</i><i style="--w:20%" class="seg s4">Élèves</i>
+          </div>
+        </div>
+        <div class="day">
+          <span class="tag tag-new">Une semaine en 2026</span>
+          <div class="day-bar">
+            <i style="--w:8%" class="seg s1">&nbsp;</i><i style="--w:7%" class="seg s2">&nbsp;</i><i style="--w:85%" class="seg s4">Accompagner les élèves</i>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERIE -->
+  <section class="gallery" id="gallery" data-label="PRE en vrai">
+    <div class="wrap">
+      <p class="eyebrow reveal">PRE, en vrai</p>
+      <h2 class="h-lg reveal split">Conçu pour le parcours, du premier jour à la dernière heure.</h2>
+      <div class="carousel panel slate reveal" id="carousel">
+        <div class="browser">
+          <div class="browser-bar"><i></i><i></i><i></i><span class="url" id="car-url">pre.cegep/etudiants</span></div>
+          <div class="slides">
+            <figure class="slide on" data-url="pre.cegep/etudiants"><img src="images/pre-students.jpg" alt="Liste des étudiants avec heures et volet" /></figure>
+            <figure class="slide" data-url="pre.cegep/activites"><img src="images/pre-activities.jpg" alt="Liste des activités avec places et inscriptions" /></figure>
+            <figure class="slide" data-url="pre.cegep/etudiants/camille-cote"><img src="images/pre-student.jpg" alt="Fiche d'une étudiante avec son volet et ses heures" /></figure>
+            <figure class="slide" data-url="pre.cegep/activites/midi-conference"><img src="images/pre-activity.jpg" alt="Détail d'une activité complète, avec les inscrits et la liste d'attente" /></figure>
+          </div>
+        </div>
+        <div class="captions">
+          <button class="cap on" data-i="0"><b>Les élèves</b><span>Heures et volet de chacun, d'un coup d'œil.</span><i class="cap-progress"></i></button>
+          <button class="cap" data-i="1"><b>Les activités</b><span>Places, inscriptions et présences au même endroit.</span><i class="cap-progress"></i></button>
+          <button class="cap" data-i="2"><b>La fiche élève</b><span>Volet, heures, horaire, santé et autorisations.</span><i class="cap-progress"></i></button>
+          <button class="cap" data-i="3"><b>Le détail d'une activité</b><span>Inscrits, liste d'attente, allergies, accessibilité.</span><i class="cap-progress"></i></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIN -->
+  <section class="finale" id="finale" data-label="2026">
+    <div class="wrap center">
+      <p class="display reveal"><s class="strike">Excel</s>, c'était bien… en 2006.</p>
+      <p class="display reveal accent">PRE, c'est 2026.</p>
+      <img class="finale-logo reveal" src="images/logo-blanc.png" alt="Parcours recherche-études" />
+      <p class="reveal finale-sub">Venez l'essayer au kiosque : on vous montre votre parcours en 2 secondes.</p>
+      <button class="btn btn-light reveal" id="restart">↺ Revenir en 2006</button>
+    </div>
+  </section>
+
+  <script src="app.js"></script>
+</body>
+</html>
